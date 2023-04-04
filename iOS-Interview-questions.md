@@ -2,7 +2,6 @@
 Frame
 The frame rectangle, which describes the view’s location and size in its superview’s coordinate system.
 Bounds
-
 The bounds rectangle, which describes the view’s location and size in its own coordinate system.
 Declaration
 
